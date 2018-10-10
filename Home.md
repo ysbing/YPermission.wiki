@@ -1,5 +1,5 @@
 
-中文版本请参看[这里](./readme_cn.md)
+中文版本请参看[这里](./readme_cn)
 
 ## I. Introduction
 Android runtime permission application library, compatible with most mobile phones, using Fragment call, support multi-scene call.
